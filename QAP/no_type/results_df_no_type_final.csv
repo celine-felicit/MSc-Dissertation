@@ -1,0 +1,81 @@
+"ext_aggr","period","variable","Coefficient","t_value","p_tailed_low","p_tailed_hi","dropped","n_actors","n_dyads"
+"Access to territory","Cold War","intensity",0.0280619852713104,10.3395089706624,1,0,FALSE,219,53
+"Access to territory","Cold War","cumulative_duration",0.00659436287140186,15.825368429928,1,0,FALSE,219,53
+"Access to territory","Cold War","common_enemy",0.252502361022064,47.1533391425442,1,0,FALSE,219,53
+"Access to territory","Cold War","proximity",0.115494588180232,33.5700278329392,1,0,FALSE,219,53
+"Access to territory","Post-CW_Pre-9/11","intensity",0.0454532432602853,15.1744785878453,1,0,FALSE,198,51
+"Access to territory","Post-CW_Pre-9/11","cumulative_duration",0.00136918791590756,5.36294112623734,0.996285714285714,0.00371428571428571,FALSE,198,51
+"Access to territory","Post-CW_Pre-9/11","common_enemy",-0.208632080775733,-21.5835632186327,0,1,FALSE,198,51
+"Access to territory","Post-CW_Pre-9/11","proximity",0.189733344475869,65.6457873992902,1,0,FALSE,198,51
+"Access to territory","9/11-AS","intensity",-0.0147281830690011,-5.96092481345376,0,1,FALSE,216,52
+"Access to territory","9/11-AS","cumulative_duration",0.00370686376317359,24.4189754625231,1,0,FALSE,216,52
+"Access to territory","9/11-AS","common_enemy",-0.123339911332486,-14.5299997707325,0,1,FALSE,216,52
+"Access to territory","9/11-AS","proximity",0.167222899323284,65.9886464047653,1,0,FALSE,216,52
+"Access to territory","Post-Arab Spring","intensity",-0.0676914901984456,-30.6073776052057,0,1,FALSE,181,25
+"Access to territory","Post-Arab Spring","cumulative_duration",0.00306757714307658,27.5665769411677,1,0,FALSE,181,25
+"Access to territory","Post-Arab Spring","common_enemy",-0.0428531637054044,-11.6260645858077,0,1,FALSE,181,25
+"Access to territory","Post-Arab Spring","proximity",0.0928417314657959,43.2091926452882,1,0,FALSE,181,25
+"Direct support","Cold War","intensity",0.195350645233862,69.6917123271198,1,0,FALSE,219,58
+"Direct support","Cold War","cumulative_duration",-0.0144794483909081,-33.6447858650398,0,1,FALSE,219,58
+"Direct support","Cold War","common_enemy",0.156289824691922,28.2593700521154,1,0,FALSE,219,58
+"Direct support","Cold War","proximity",0.12620871963852,35.5192830367805,1,0,FALSE,219,58
+"Direct support","Post-CW_Pre-9/11","intensity",0.0909663936917475,31.2860612332443,1,0,FALSE,198,49
+"Direct support","Post-CW_Pre-9/11","cumulative_duration",-0.00737086277660663,-29.7426260746145,0,1,FALSE,198,49
+"Direct support","Post-CW_Pre-9/11","common_enemy",-0.159550121020107,-17.0043566573988,0,1,FALSE,198,49
+"Direct support","Post-CW_Pre-9/11","proximity",0.205103075313654,73.1065661319413,1,0,FALSE,198,49
+"Direct support","9/11-AS","intensity",0.203217608840448,62.9770209866252,1,0,FALSE,216,108
+"Direct support","9/11-AS","cumulative_duration",0.0160715870408988,81.0654661497436,1,0,FALSE,216,108
+"Direct support","9/11-AS","common_enemy",0.11644108242479,10.5032696581053,0.999428571428571,0.000571428571428571,FALSE,216,108
+"Direct support","9/11-AS","proximity",-0.0594185074459256,-17.9535987780136,0,1,FALSE,216,108
+"Direct support","Post-Arab Spring","intensity",0.192644827448707,42.6630104324207,1,0,FALSE,181,128
+"Direct support","Post-Arab Spring","cumulative_duration",0.0110599630868995,48.679165422789,1,0,FALSE,181,128
+"Direct support","Post-Arab Spring","common_enemy",0.0824668452604579,10.9580006194115,1,0,FALSE,181,128
+"Direct support","Post-Arab Spring","proximity",0.0355160237866579,8.09579228388081,0.999428571428571,0.000571428571428571,FALSE,181,128
+"Mixed support","Cold War","intensity",0.0708187979001198,16.9820231697659,1,0,FALSE,219,157
+"Mixed support","Cold War","cumulative_duration",0.0467706693370528,73.0489418924095,1,0,FALSE,219,157
+"Mixed support","Cold War","common_enemy",0.152865597591283,18.5787343108358,1,0,FALSE,219,157
+"Mixed support","Cold War","proximity",0.126403888198435,23.9116671244567,1,0,FALSE,219,157
+"Mixed support","Post-CW_Pre-9/11","intensity",0.258811666856997,59.4317955220422,1,0,FALSE,198,133
+"Mixed support","Post-CW_Pre-9/11","cumulative_duration",0.0197385887271268,53.179245509504,1,0,FALSE,198,133
+"Mixed support","Post-CW_Pre-9/11","common_enemy",0.0851928504898277,6.06221458751696,0.997714285714286,0.00228571428571429,FALSE,198,133
+"Mixed support","Post-CW_Pre-9/11","proximity",0.12493313785816,29.7321933977511,1,0,FALSE,198,133
+"Mixed support","9/11-AS","intensity",0.38311770091418,90.9311402020009,1,0,FALSE,216,232
+"Mixed support","9/11-AS","cumulative_duration",0.0124904097585535,48.2517921415655,1,0,FALSE,216,232
+"Mixed support","9/11-AS","common_enemy",0.206622386031051,14.2743156666677,1,0,FALSE,216,232
+"Mixed support","9/11-AS","proximity",0.281175366414243,65.0678848527449,1,0,FALSE,216,232
+"Mixed support","Post-Arab Spring","intensity",0.327131730310973,60.2947311685698,1,0,FALSE,181,242
+"Mixed support","Post-Arab Spring","cumulative_duration",0.0168845221066817,61.8501514002187,1,0,FALSE,181,242
+"Mixed support","Post-Arab Spring","common_enemy",0.312586021098211,34.5687789542041,1,0,FALSE,181,242
+"Mixed support","Post-Arab Spring","proximity",0.0851374605436755,16.1517006998576,1,0,FALSE,181,242
+"Operational support","Cold War","intensity",0.095136802016275,31.5821487011692,1,0,FALSE,219,64
+"Operational support","Cold War","cumulative_duration",0.0125971391670675,27.2373291182964,1,0,FALSE,219,64
+"Operational support","Cold War","common_enemy",-0.0191289316093114,-3.21846897461086,0,1,FALSE,219,64
+"Operational support","Cold War","proximity",0.00817981185845587,2.1421258631082,0.944857142857143,0.0551428571428571,FALSE,219,64
+"Operational support","Post-CW_Pre-9/11","intensity",0.101803401052853,41.3283713424488,1,0,FALSE,198,30
+"Operational support","Post-CW_Pre-9/11","cumulative_duration",0.00518390860734801,24.6907573860313,1,0,FALSE,198,30
+"Operational support","Post-CW_Pre-9/11","common_enemy",0.0552915637279784,6.9556549660521,0.991142857142857,0.00885714285714286,FALSE,198,30
+"Operational support","Post-CW_Pre-9/11","proximity",-0.031919642352091,-13.4294528957097,0,1,FALSE,198,30
+"Operational support","9/11-AS","intensity",-0.00688925208152167,-2.72469282593821,0.00571428571428571,0.994285714285714,FALSE,216,50
+"Operational support","9/11-AS","cumulative_duration",0.00413740251078443,26.6335825942332,1,0,FALSE,216,50
+"Operational support","9/11-AS","common_enemy",-0.0558498700224682,-6.42932151263615,0,1,FALSE,216,50
+"Operational support","9/11-AS","proximity",0.0949906420687214,36.6298631433197,1,0,FALSE,216,50
+"Operational support","Post-Arab Spring","intensity",-0.00124312411175343,-0.366720411489282,0.322571428571429,0.677428571428571,FALSE,181,57
+"Operational support","Post-Arab Spring","cumulative_duration",0.00261724990887382,15.34479490511,1,0,FALSE,181,57
+"Operational support","Post-Arab Spring","common_enemy",0.05625913684007,9.95798465298953,1,0,FALSE,181,57
+"Operational support","Post-Arab Spring","proximity",0.0956824442210581,29.0531835537644,1,0,FALSE,181,57
+"Similar operational support","Cold War","intensity",0.194484416670085,41.7347253713001,1,0,FALSE,219,209
+"Similar operational support","Cold War","cumulative_duration",0.0574435111616362,80.2884724414058,1,0,FALSE,219,209
+"Similar operational support","Cold War","common_enemy",0.0132901369025421,1.44546537609536,0.905428571428571,0.0945714285714286,FALSE,219,209
+"Similar operational support","Cold War","proximity",-0.0732636288073717,-12.4025138856352,0,1,FALSE,219,209
+"Similar operational support","Post-CW_Pre-9/11","intensity",0.0681196232794556,15.3286196598453,1,0,FALSE,198,129
+"Similar operational support","Post-CW_Pre-9/11","cumulative_duration",0.022849269814439,60.3245663843645,1,0,FALSE,198,129
+"Similar operational support","Post-CW_Pre-9/11","common_enemy",0.379374122536826,26.4540194875343,1,0,FALSE,198,129
+"Similar operational support","Post-CW_Pre-9/11","proximity",0.169952712174408,39.6344841659307,1,0,FALSE,198,129
+"Similar operational support","9/11-AS","intensity",0.33398551316821,82.7360869183047,1,0,FALSE,216,165
+"Similar operational support","9/11-AS","cumulative_duration",0.00659281759087129,26.582434380929,1,0,FALSE,216,165
+"Similar operational support","9/11-AS","common_enemy",0.19401688205622,13.9895702522556,0.999714285714286,0.000285714285714286,FALSE,216,165
+"Similar operational support","9/11-AS","proximity",0.133506290684954,32.2461654294493,1,0,FALSE,216,165
+"Similar operational support","Post-Arab Spring","intensity",0.339836371643503,61.4091396915961,1,0,FALSE,181,207
+"Similar operational support","Post-Arab Spring","cumulative_duration",0.0148029352916631,53.1626103680289,1,0,FALSE,181,207
+"Similar operational support","Post-Arab Spring","common_enemy",0.0152130657953896,1.64944444771465,0.927714285714286,0.0722857142857143,FALSE,181,207
+"Similar operational support","Post-Arab Spring","proximity",-0.0165035210936941,-3.06959190919786,0.00714285714285714,0.992857142857143,FALSE,181,207
