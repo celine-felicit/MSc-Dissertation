@@ -1,0 +1,143 @@
+Sample statistics summary:
+
+Iterations = 100500:2e+06
+Thinning interval = 500 
+Number of chains = 1 
+Sample size per chain = 3800 
+
+1. Empirical mean and standard deviation for each variable,
+   plus standard error of the mean:
+
+                            Mean      SD Naive SE Time-series SE
+edges                     0.7139  11.039  0.17907        0.30277
+nodeicov.cum_duration     6.8779 139.874  2.26905        3.85435
+nodeicov.intensity_node  -0.7430   5.428  0.08805        0.14476
+edgecov.cov_coalition    -0.1232   7.796  0.12647        0.20796
+edgecov.cov_common_enemy  0.3805   3.540  0.05742        0.08067
+edgecov.cov_proximity     0.8916   7.954  0.12904        0.20557
+gwideg.fixed.0.5          0.4641   4.040  0.06553        0.10434
+gwodeg.fixed.0.5          0.5456   5.054  0.08199        0.12699
+
+2. Quantiles for each variable:
+
+                             2.5%     25%     50%     75%   97.5%
+edges                     -21.000  -7.000  1.0000   8.000  22.000
+nodeicov.cum_duration    -269.989 -84.541 10.9251 100.014 277.255
+nodeicov.intensity_node   -11.604  -4.349 -0.6671   2.971   9.812
+edgecov.cov_coalition     -15.025  -5.000  0.0000   5.000  15.000
+edgecov.cov_common_enemy   -6.000  -2.000  0.0000   3.000   7.000
+edgecov.cov_proximity     -15.000  -5.000  1.0000   6.000  16.000
+gwideg.fixed.0.5           -7.285  -2.239  0.4344   3.306   8.258
+gwodeg.fixed.0.5           -9.187  -2.902  0.5750   3.901  10.242
+
+
+Are sample statistics significantly different from observed?
+                edges nodeicov.cum_duration nodeicov.intensity_node
+diff.      0.71394737             6.8779472           -7.430132e-01
+test stat. 2.35802195             1.7844646           -5.132734e+00
+P-val.     0.01837261             0.0743482            2.855640e-07
+           edgecov.cov_coalition edgecov.cov_common_enemy
+diff.                 -0.1231579             3.805263e-01
+test stat.            -0.5922147             4.717000e+00
+P-val.                 0.5537068             2.393474e-06
+           edgecov.cov_proximity gwideg.fixed.0.5 gwodeg.fixed.0.5
+diff.               8.915789e-01     4.640892e-01     0.5455797752
+test stat.          4.337194e+00     4.447727e+00     4.2963555909
+P-val.              1.443132e-05     8.678386e-06     0.0000173629
+                 (Omni)
+diff.                NA
+test stat. 1.316660e+02
+P-val.     1.588477e-23
+
+Sample statistics cross-correlations:
+                             edges nodeicov.cum_duration
+edges                    1.0000000             0.7948312
+nodeicov.cum_duration    0.7948312             1.0000000
+nodeicov.intensity_node  0.6719907             0.5506012
+edgecov.cov_coalition    0.7530865             0.5431045
+edgecov.cov_common_enemy 0.3739798             0.2622682
+edgecov.cov_proximity    0.7686423             0.6384640
+gwideg.fixed.0.5         0.5277585             0.5502025
+gwodeg.fixed.0.5         0.6952355             0.5692226
+                         nodeicov.intensity_node edgecov.cov_coalition
+edges                                  0.6719907            0.75308649
+nodeicov.cum_duration                  0.5506012            0.54310449
+nodeicov.intensity_node                1.0000000            0.67186810
+edgecov.cov_coalition                  0.6718681            1.00000000
+edgecov.cov_common_enemy               0.1989250            0.22073556
+edgecov.cov_proximity                  0.5012804            0.53983968
+gwideg.fixed.0.5                       0.1778096            0.08988116
+gwodeg.fixed.0.5                       0.4372456            0.69599170
+                         edgecov.cov_common_enemy edgecov.cov_proximity
+edges                                   0.3739798             0.7686423
+nodeicov.cum_duration                   0.2622682             0.6384640
+nodeicov.intensity_node                 0.1989250             0.5012804
+edgecov.cov_coalition                   0.2207356             0.5398397
+edgecov.cov_common_enemy                1.0000000             0.4055867
+edgecov.cov_proximity                   0.4055867             1.0000000
+gwideg.fixed.0.5                        0.2130484             0.5145254
+gwodeg.fixed.0.5                        0.2160632             0.5793485
+                         gwideg.fixed.0.5 gwodeg.fixed.0.5
+edges                          0.52775853        0.6952355
+nodeicov.cum_duration          0.55020251        0.5692226
+nodeicov.intensity_node        0.17780960        0.4372456
+edgecov.cov_coalition          0.08988116        0.6959917
+edgecov.cov_common_enemy       0.21304843        0.2160632
+edgecov.cov_proximity          0.51452539        0.5793485
+gwideg.fixed.0.5               1.00000000        0.2503541
+gwodeg.fixed.0.5               0.25035413        1.0000000
+
+Sample statistics auto-correlation:
+Chain 1 
+              edges nodeicov.cum_duration nodeicov.intensity_node
+Lag 0    1.00000000            1.00000000              1.00000000
+Lag 500  0.46297704            0.46110790              0.45980826
+Lag 1000 0.23306506            0.23690948              0.22281914
+Lag 1500 0.11545787            0.12431439              0.10938214
+Lag 2000 0.04851759            0.05636361              0.06107567
+Lag 2500 0.02024308            0.02624522              0.01497533
+         edgecov.cov_coalition edgecov.cov_common_enemy
+Lag 0               1.00000000               1.00000000
+Lag 500             0.45993506               0.32736192
+Lag 1000            0.22569843               0.11008158
+Lag 1500            0.12473259               0.04552995
+Lag 2000            0.07773142               0.02616640
+Lag 2500            0.02907442               0.03376703
+         edgecov.cov_proximity gwideg.fixed.0.5 gwodeg.fixed.0.5
+Lag 0               1.00000000      1.000000000       1.00000000
+Lag 500             0.40741603      0.405696451       0.35811258
+Lag 1000            0.19341488      0.193314609       0.15470556
+Lag 1500            0.09810588      0.075845923       0.09241844
+Lag 2000            0.04951214      0.014461448       0.05212517
+Lag 2500            0.02694015     -0.006315149       0.02910440
+
+Sample statistics burn-in diagnostic (Geweke):
+Chain 1 
+
+Fraction in 1st window = 0.1
+Fraction in 2nd window = 0.5 
+
+                   edges    nodeicov.cum_duration  nodeicov.intensity_node 
+               1.6951364                2.0878778                1.3212245 
+   edgecov.cov_coalition edgecov.cov_common_enemy    edgecov.cov_proximity 
+               1.0174471               -0.8542495                0.3549591 
+        gwideg.fixed.0.5         gwodeg.fixed.0.5 
+               1.4631029                2.0055792 
+
+Individual P-values (lower = worse):
+                   edges    nodeicov.cum_duration  nodeicov.intensity_node 
+              0.09004955               0.03680886               0.18642653 
+   edgecov.cov_coalition edgecov.cov_common_enemy    edgecov.cov_proximity 
+              0.30894079               0.39296674               0.72262021 
+        gwideg.fixed.0.5         gwodeg.fixed.0.5 
+              0.14343922               0.04490116 
+Joint P-value (lower = worse):  0.1152563 
+
+Note: MCMC diagnostics shown here are from the last round of
+  simulation, prior to computation of final parameter estimates.
+  Because the final estimates are refinements of those used for
+  this simulation run, these diagnostics may understate model
+  performance. To directly assess the performance of the final
+  model on in-model statistics, please use the GOF command:
+  gof(ergmFitObject, GOF=~model).
+

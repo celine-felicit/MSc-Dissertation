@@ -1,0 +1,78 @@
+
+\documentclass[border=10pt]{standalone}
+\usepackage[dvipsnames]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning, arrows}
+
+\begin{document}
+\begin{tikzpicture}[
+  scale=1, 
+  every node/.style={draw, rounded corners, align=center, minimum width=2.8cm, minimum height=1cm, font=\small}, 
+  node distance=1.8cm, 
+  ->, >=stealth, thick
+]
+
+% --- Conflict characteristics (included in analysis) ---
+\node[fill=OliveGreen!15, draw=gray] (proximity) {Geographic proximity};
+\node[below=of proximity, fill=OliveGreen!15, draw=OliveGreen!70!black] (type) {Type of conflict};
+\node[below=of type, fill=OliveGreen!15, draw=OliveGreen!70!black] (intensity) {Intensity};
+\node[below=of intensity, fill=OliveGreen!15, draw=OliveGreen!70!black] (duration) {Cumulative duration};
+\node[below=of duration, fill=OliveGreen!15, draw=OliveGreen!70!black] (period) {Historical period};
+\node[below=of period, fill=OliveGreen!15, draw=OliveGreen!70!black] (enemy) {Common enemy};
+\node[right=8cm of type, fill=gray!15, draw=OliveGreen!70!black] (coalition) {Coalition support};
+
+% --- Unmeasured confounders (not included) ---
+\node[right=2.5cm of period, fill=gray!15, draw=gray] (ties) {Shared cultural or \\ideological ties};
+\node[right=2.5cm of proximity, fill=gray!15, draw=gray] (trade) {Trade\\connections};
+\node[right=2.5cm of trade, fill=gray!15, draw=gray] (media) {Media\\coverage};
+\node[right=2.5cm of enemy, fill=gray!15, draw=gray] (supporter) {Supporter\\characteristics};]
+
+% --- Outcomes ---
+\node[below=2cm of coalition, fill=RoyalBlue!15, draw=RoyalBlue!70!black] (external) {Provision of\\external support};
+\node[below=2cm of external, fill=RoyalBlue!15, draw=RoyalBlue!70!black] (form) {Form of support};
+
+% --- Edges: conflict characteristics to outcomes ---
+\draw[OliveGreen!70!black] (type) -- (external);
+\draw[OliveGreen!70!black] (intensity) -- (external);
+\draw[OliveGreen!70!black] (duration) -- (external);
+\draw[OliveGreen!70!black] (period) -- (external);
+\draw[OliveGreen!70!black] (proximity) -- (external);
+\draw[OliveGreen!70!black] (enemy) to[bend right=112] (external);
+
+\draw[OliveGreen!70!black] (type) -- (form);
+\draw[OliveGreen!70!black] (intensity) -- (form);
+\draw[OliveGreen!70!black] (duration) -- (form);
+\draw[OliveGreen!70!black] (proximity) -- (form);
+\draw[OliveGreen!70!black] (enemy) to[bend right=15] (form);
+
+% --- Edges: among conflict characteristics ---
+\draw[OliveGreen!70!black] (type) -- (intensity);
+\draw[OliveGreen!70!black] (type) to[bend right=50] (duration);
+\draw[OliveGreen!70!black] (intensity) -- (duration);
+
+% --- Edges: unmeasured to outcomes ---
+\draw[gray] (media) to[bend left=40] (external);
+\draw[gray] (ties) -- (external);
+\draw[gray] (trade) -- (external);
+\draw[gray] (supporter) to[bend right=112] (external);
+\draw[gray] (media) to[bend left=55] (form);
+\draw[gray] (ties) -- (form);
+\draw[gray] (trade) to[bend right=10] (form);
+\draw[gray] (supporter) -- (form);
+
+% --- Edges: conflict characteristics to unmeasured ---
+\draw[gray] (period) -- (ties);
+\draw[gray] (ties) -- (enemy);
+\draw[gray] (proximity) -- (trade);
+\draw[gray] (intensity) -- (media);
+\draw[gray] (proximity) to[bend left=10] (media);
+\draw[gray] (trade) -- (media);
+
+% --- Edges: coalition and outcomes ---
+\draw[OliveGreen!70!black] (coalition) to[bend left=50] (form);
+\draw[OliveGreen!70!black] (coalition) -- (external);
+\draw[RoyalBlue!70!black] (external) -- (form);
+
+\end{tikzpicture}
+\end{document}
+
